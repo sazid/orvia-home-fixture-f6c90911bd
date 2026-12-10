@@ -20,4 +20,3 @@ document.querySelector("#network").onclick = async () => {
     }
 };
 home.addEventListener("homePressed", () => { state.textContent = "First page"; });
-requestAnimationFrame(() => requestAnimationFrame(() => home.request("drawn")));
